@@ -35,3 +35,12 @@ All images were downloaded at their original server resolution from `https://iht
 - Python 3 (`aiohttp`, `pillow`, `numpy`)
 - `potrace`
 - `fontforge`
+
+## Usage
+
+```bash
+python3 download_nstm_fonts.py
+python3 convert_to_svg.py
+fontforge -script build_ttf.py
+```
+
